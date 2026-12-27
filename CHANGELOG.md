@@ -11,3 +11,8 @@
 
 ### Fixed
 - Reject the 21st DVD when cart reaches `MAX_NUMBERS_ORDERED` (Fixes #6)
+
+## [1.2.0] - 2026-12-27
+### Added
+- `search_by_category()` and unit tests (`tests/test_search.py`)
+- GitHub Actions CI workflow (`.github/workflows/ci.yml`)
